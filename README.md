@@ -159,7 +159,7 @@
       </div>
 
       <div class="name-block">
-        <span class="name-kr">정 명 기</span>
+        <span class="name-kr">전 명 기</span>
         <span class="name-rank">부장</span>
       </div>
       <div class="divider"></div>
